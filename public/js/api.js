@@ -118,7 +118,7 @@
     });
   }
 
-  function send(path, opts, method) {
+  function send(path, opts, method, again) {
     var go = method === 'POST' && !csrf ? me() : Promise.resolve();
     return go.then(function () {
       var init = { method: method, credentials: 'same-origin', headers: {} };
@@ -137,6 +137,11 @@
         throw err;
       }
       return j.data;
+    }).catch(function (e) {
+      // A first visit sends several requests at once, and each one can start its own session. The token may then belong
+      // to the wrong one. The server did nothing with a refused token, so get a fresh one and try once more.
+      if (e.code !== 'bad_csrf' || again) { throw e; }
+      return me(true).then(function () { return send(path, opts, method, true); });
     });
   }
 
