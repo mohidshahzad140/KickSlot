@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Arena details - KickSlot</title>
+<meta name="description" content="Edit your arena details, location and photos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..900;1,62..125,300..900&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#0f1110">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="stylesheet" href="css/ks2.css">
+<link rel="expect" href="#ks-end" blocking="render">
+</head>
+<body class="v2" data-page="owner-arena">
+<script src="js/layout.js"></script>
+<div id="ks-nav"></div>
+<main id="main">
+<header class="pg-head pad">
+  <h1>Arena</h1>
+  <div class="ks-ow-top"><nav class="ks-tabs ks-ow-menu" id="own-menu" aria-label="Owner pages"></nav><div class="ks-ow-switch" id="own-switch"></div></div>
+</header>
+<div class="pg-body pad ks-acc">
+<section aria-label="Arena details">
+  <div id="own-status"></div>
+  <div id="own-body">
+    <form class="ks-glass ks-ow-card ks-ow-form" id="af" novalidate>
+      <label class="ks-field"><span>Arena name</span><input type="text" id="f-name" maxlength="120" required autocomplete="off"></label>
+      <label class="ks-field"><span>Area</span><select id="f-area" required></select></label>
+      <label class="ks-field"><span>Address</span><input type="text" id="f-address" maxlength="255" autocomplete="off"></label>
+      <div class="ks-ow-two">
+        <label class="ks-field"><span>Phone</span><input type="tel" id="f-phone" placeholder="03001234567" maxlength="11" inputmode="numeric" required></label>
+        <label class="ks-field"><span>WhatsApp (optional)</span><input type="tel" id="f-wa" placeholder="03001234567" maxlength="11" inputmode="numeric"></label>
+      </div>
+      <label class="ks-field"><span>Map link (optional)</span><input type="text" id="f-map" maxlength="500" placeholder="https://maps.google.com/..." inputmode="url" autocomplete="off"></label>
+      <label class="ks-field"><span>Website or listing link (optional)</span><input type="text" id="f-link" maxlength="500" placeholder="https://..." inputmode="url" autocomplete="off"></label>
+      <label class="ks-field"><span>Description</span><textarea id="f-desc" rows="4" maxlength="1000"></textarea></label>
+      <fieldset class="ks-ow-fs"><legend>Facilities</legend><div id="f-fac" class="ks-ow-checks"></div></fieldset>
+      <div class="ks-ow-two">
+        <label class="ks-field"><span>Opens</span><select id="f-open"></select></label>
+        <label class="ks-field"><span>Closes</span><select id="f-close"></select></label>
+      </div>
+      <fieldset class="ks-ow-fs"><legend>Location (optional)</legend>
+        <p class="ks-hint" id="mapHint">Click the map to drop a pin, or type the coordinates.</p>
+        <div id="pick" class="ks-ow-map" aria-label="Map for choosing the arena location"></div>
+        <div class="ks-ow-two">
+          <label class="ks-field"><span>Latitude</span><input type="text" id="f-lat" inputmode="decimal" autocomplete="off"></label>
+          <label class="ks-field"><span>Longitude</span><input type="text" id="f-lng" inputmode="decimal" autocomplete="off"></label>
+        </div>
+        <button class="ks-btn ghost" type="button" id="clearLoc">Clear location</button>
+      </fieldset>
+      <fieldset class="ks-ow-fs" id="courtsFs" hidden><legend>Courts</legend>
+        <div id="courtRows"></div>
+        <button class="ks-btn ghost" type="button" id="addCourt">Add another court</button>
+      </fieldset>
+      <p class="ks-note" id="afMsg" role="alert" hidden></p>
+      <button class="ks-btn" type="submit" id="afSave">Save arena</button>
+    </form>
+    <div class="ks-glass ks-ow-card" id="photos" hidden>
+      <h2 class="ks-ow-h">Photos</h2>
+      <p class="ks-note">6 photos max. JPG or PNG, up to 2 MB each.</p>
+      <div class="ks-ow-thumbs" id="thumbs"></div>
+      <label class="ks-field"><span>Add photos</span><input type="file" id="upl" accept="image/jpeg,image/png" multiple></label>
+      <ul class="ks-ow-ups" id="ups" aria-live="polite"></ul>
+    </div>
+  </div>
+</section>
+</div>
+</main>
+<div id="ks-footer"></div>
+<div id="ts" role="status"></div>
+<script src="js/api.js"></script>
+<script src="js/courts.js"></script>
+<script src="js/maps.js"></script>
+<script src="js/owner-shell.js"></script>
+<script src="js/owner-arena.js"></script>
+<i id="ks-end" hidden></i>
+</body>
+</html>

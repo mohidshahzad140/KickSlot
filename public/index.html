@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KickSlot - Book a sports court in Faisalabad</title>
+<meta name="description" content="See live free hours at futsal, padel, cricket, badminton, table tennis and snooker venues in Faisalabad, pick your slot and pay online or at the ground.">
+<meta name="theme-color" content="#0f1110">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..900;1,62..125,300..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/ks2.css">
+</head>
+<body class="v2 loading" data-page="home">
+<script src="js/layout.js"></script>
+
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="mark" id="lmark"><span>KickSlot</span></div>
+  <div class="lcount x" id="count">0</div>
+  <div class="lbar"><i id="lfill"></i></div>
+  <svg class="lball" id="lball" viewBox="0 0 26 26"><circle cx="13" cy="13" r="12" fill="#fff"/><path d="M13 7l4.5 3.3-1.7 5.2h-5.6L8.5 10.3z" fill="#0f1110"/><path d="M13 1v6M24.5 10.3l-7 0M20 22l-4.2-6.5M6 22l4.2-6.5M1.5 10.3h7" stroke="#0f1110" stroke-width="1.3"/></svg>
+</div>
+<div class="wipe w1" aria-hidden="true"><div class="x">Game on</div></div>
+<div class="wipe w2" aria-hidden="true"><div class="x">Book. Play.</div></div>
+
+<div id="ks-nav"></div>
+
+<main id="main">
+  <section class="hero pad" id="hero" aria-labelledby="h1">
+    <div class="stage" aria-hidden="true">
+      <div class="pitch" id="pitch">
+        <svg viewBox="0 0 160 100" fill="none" stroke="rgba(255,255,255,.85)" stroke-width=".7"><rect x="4" y="4" width="152" height="92" rx="1"/><line x1="80" y1="4" x2="80" y2="96"/><circle cx="80" cy="50" r="13"/><circle cx="80" cy="50" r=".9" fill="#fff"/><path d="M4 30h14a20 20 0 0 1 0 40H4M156 30h-14a20 20 0 0 0 0 40h14"/><rect x="1" y="42" width="3" height="16"/><rect x="156" y="42" width="3" height="16"/></svg>
+        <span class="pl a" style="left:20%;top:50%"></span><span class="pl a" style="left:36%;top:28%"></span><span class="pl a" style="left:38%;top:70%"></span><span class="pl a" style="left:58%;top:45%"></span><span class="pl a" style="left:9%;top:50%"></span>
+        <span class="pl b" style="left:80%;top:50%"></span><span class="pl b" style="left:64%;top:30%"></span><span class="pl b" style="left:66%;top:72%"></span><span class="pl b" style="left:46%;top:56%"></span><span class="pl b" style="left:91%;top:50%"></span>
+        <span class="ball" id="ball" style="left:20%;top:50%"></span>
+      </div>
+      <div class="chip c1" id="chip1"><small class="live">Free tonight</small><span>Finding a slot…</span></div>
+      <div class="chip c2" id="chip2"><small>Split 10 ways</small><span>Rs 400 each</span></div>
+    </div>
+    <div class="copy">
+      <div class="heads">
+        <h1 class="head x h-a" id="h1"><span class="line"><span>Book the</span></span><span class="line"><span>court.</span></span><span class="line"><span>Tonight.</span></span></h1>
+        <p class="head x h-b" aria-hidden="true"><span class="line"><span>Skip the</span></span><span class="line"><span>WhatsApp</span></span><span class="line"><span>wait.</span></span></p>
+      </div>
+      <form class="find" id="fs" aria-label="Find a slot">
+        <label><span>Area</span><select id="fa"><option value="">All areas</option></select></label>
+        <label><span>Day</span><select id="fd"></select></label>
+        <button class="btn" type="submit">Find a slot</button>
+      </form>
+      <div class="sports" id="sportChips" role="group" aria-label="Sport"></div>
+      <div class="stats" aria-label="KickSlot in numbers"><div class="stat"><div class="n" id="stV">–</div><p>venues</p></div><div class="stat"><div class="n" id="stA">–</div><p>areas</p></div><div class="stat"><div class="n" id="stS">–</div><p>sports</p></div></div>
+    </div>
+  </section>
+
+
+  <section class="say pad" aria-labelledby="sayH">
+    <div>
+      <h2 class="sr" id="sayH">Free tonight across Faisalabad</h2>
+      <p class="big x" id="say">One city. Every free hour tonight, without a single phone call.</p>
+      <small>Real Faisalabad venue names and Google ratings. Prices are samples for this student project.</small>
+    </div>
+    <div class="board" id="board">
+      <div class="board-top"><span class="x" id="boardT">Tonight in Faisalabad</span><span class="clock" id="clock">--:--</span></div>
+      <div id="rows" aria-live="off"><div class="sk board-sk"></div><div class="sk board-sk"></div><div class="sk board-sk"></div><div class="sk board-sk"></div><div class="sk board-sk"></div></div>
+    </div>
+  </section>
+
+  <section class="day" id="venues" aria-labelledby="railH">
+    <div class="rail-wrap pad" id="railWrap">
+      <div class="rail-head"><div><h2 class="h2 x" id="railH">Most booked</h2><a class="more" id="railAll" href="arenas.html">All venues</a></div><p>Each venue shows its next free hour today. Tap one to see the whole day and book.</p></div>
+      <div class="rail" id="rail"><div class="vc skel"></div><div class="vc skel"></div><div class="vc skel"></div><div class="vc skel"></div></div>
+    </div>
+
+    <div class="charts pad" aria-labelledby="chH">
+      <div class="charts-head">
+        <h2 class="h2 x" id="chH">What an<br>hour costs</h2>
+        <div>
+          <p class="note">The cheapest and dearest hour for each sport across live venues. Tap a sport to see its venues.</p>
+          <div class="legend"><span><i style="background:var(--turf)"></i>Price range</span><span><i style="background:var(--kick);width:8px"></i>Top price</span></div>
+        </div>
+      </div>
+      <div class="chart-col">
+        <div class="chart" id="priceBox" hidden><h3 class="x">Per hour, by sport</h3><div id="prices"></div></div>
+        <div class="chart" id="busyBox" hidden><h3 class="x">When the city plays <small>bookings by hour, next 7 days</small></h3><div class="bars" id="busy" role="img" aria-label="Bookings per hour of the day"></div><p class="busy-note" id="busyNote"></p></div>
+      </div>
+    </div>
+
+    <div class="steps pad" id="how" aria-labelledby="howH">
+      <h2 class="h2 x" id="howH">Group chat<br>to kick-off</h2>
+      <article class="step s1"><div class="step-txt"><div class="n x">1</div><h3 class="x">Pick an hour</h3><p>Choose a sport and a day. Every venue shows its free hours, so nobody has to call around.</p><a class="cta" href="arenas.html">Browse venues</a></div><div class="step-vis" aria-hidden="true"><div class="sgrid" id="sgrid"></div></div></article>
+      <article class="step s2"><div class="step-txt"><div class="n x">2</div><h3 class="x">Lock it in</h3><p>Pay online and get 10% off, or pay a Rs 500 deposit now and the rest at the ground. The slot is held for 10 minutes while you pay.</p><a class="cta" href="how-it-works.html">How payment works</a></div><div class="step-vis" aria-hidden="true"><div class="pay"><div class="opt on" id="o1"><div>Pay online<small>10% off the hour</small></div><span class="amt">Rs 4,050</span><span class="tog"><i></i></span></div><div class="opt" id="o2"><div>Deposit now<small>Rest at the ground</small></div><span class="amt">Rs 500</span><span class="tog"><i></i></span></div></div></div></article>
+      <article class="step s3"><div class="step-txt"><div class="n x">3</div><h3 class="x">Split it and play</h3><p>Share the cost with the squad and get a reminder two hours before kick-off. Cancel up to 3 hours before for a full refund.</p><a class="cta" href="faq.html">Read the FAQ</a></div><div class="step-vis" aria-hidden="true"><div class="split"><div class="squad" id="squad"></div><div class="bill x" id="bill">Rs 4,500</div><div class="bill-sub" id="billSub">for the hour</div></div></div></article>
+    </div>
+
+    <div class="owners">
+      <div><h2 class="x">Run a venue?</h2><p>Put your courts and hours online, see every booking in one place and stop answering the same WhatsApp question all day.</p></div>
+      <a class="btn" href="owners.html">List your venue</a>
+    </div>
+  </section>
+
+  <section class="end pad" aria-labelledby="endH">
+    <h2 class="x" id="endH">Got ten people?<br>Get a court.</h2>
+    <div class="end-cta"><a class="btn" href="arenas.html">See tonight's free hours</a></div>
+  </section>
+</main>
+<div id="ks-footer"></div>
+<div id="ts" role="status"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.3.4/dist/lenis.min.js"></script>
+<script src="js/api.js"></script>
+<script src="js/courts.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>

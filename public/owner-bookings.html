@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bookings - KickSlot</title>
+<meta name="description" content="Every booking at your arena, with filters. Cancel, mark played or no-show.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..900;1,62..125,300..900&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#0f1110">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="stylesheet" href="css/ks2.css">
+<link rel="expect" href="#ks-end" blocking="render">
+</head>
+<body class="v2" data-page="owner-bookings">
+<script src="js/layout.js"></script>
+<div id="ks-nav"></div>
+<main id="main">
+<header class="pg-head pad">
+  <h1>Bookings</h1>
+  <div class="ks-ow-top"><nav class="ks-tabs ks-ow-menu" id="own-menu" aria-label="Owner pages"></nav><div class="ks-ow-switch" id="own-switch"></div></div>
+</header>
+<div class="pg-body pad ks-acc">
+<section aria-label="Bookings">
+  <div id="own-status"></div>
+  <div id="own-body">
+    <form class="ks-glass ks-bkf" id="flt" novalidate>
+      <label class="ks-field"><span>Status</span><select id="fStatus"><option value="">All</option><option value="pending_payment">Awaiting payment</option><option value="confirmed">Confirmed</option><option value="completed">Played</option><option value="no_show">No-show</option><option value="cancelled">Cancelled</option><option value="expired">Expired</option></select></label>
+      <label class="ks-field"><span>From</span><input type="date" id="fFrom"></label>
+      <label class="ks-field"><span>To</span><input type="date" id="fTo"></label>
+      <label class="ks-field"><span>Court</span><select id="fCourt"><option value="">All courts</option></select></label>
+      <div class="ks-bkf-b"><button class="ks-btn" type="submit">Apply</button><button class="ks-btn ghost" type="button" id="fClear">Clear</button></div>
+    </form>
+    <p class="ks-note" id="cnt" aria-live="polite"></p>
+    <div id="list"><p class="ks-note">Loading</p></div>
+    <nav class="ks-pgn" id="pgn" aria-label="Pages" hidden>
+      <button class="ks-btn ghost" type="button" id="prev">Prev</button><span id="pgl"></span><button class="ks-btn ghost" type="button" id="next">Next</button>
+    </nav>
+  </div>
+</section>
+</div>
+</main>
+<div id="ks-footer"></div>
+<div id="ts" role="status"></div>
+<script src="js/api.js"></script>
+<script src="js/courts.js"></script>
+<script src="js/owner-shell.js"></script>
+<script src="js/owner-bookings.js"></script>
+<i id="ks-end" hidden></i>
+</body>
+</html>

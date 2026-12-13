@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Venue - KickSlot</title>
+<meta name="description" content="See photos, hours, location and free slots for a sports venue in Faisalabad, then book your court, turf or table.">
+<meta name="theme-color" content="#0f1110">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..900;1,62..125,300..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/ks2.css">
+<link rel="expect" href="#ks-end" blocking="render">
+</head>
+<body class="v2" data-page="arena">
+<script src="js/layout.js"></script>
+<div id="ks-nav"></div>
+<main id="main">
+  <header class="pg-head pad">
+    <p class="ks-note" id="msg">Loading venue</p>
+    <div id="aph" hidden>
+      <div id="gal"></div>
+      <div class="ks-ap-head">
+        <div class="ks-ap-title" id="head"></div>
+        <div class="ks-ap-acts" id="acts"></div>
+      </div>
+      <p class="ks-ap-desc" id="desc"></p>
+      <ul class="ks-facs" id="facs" aria-label="Facilities"></ul>
+    </div>
+  </header>
+
+  <div class="pg-body pad" id="ap" hidden>
+    <h2 class="ks-ap-h" id="bk-h">Book a slot</h2>
+    <div class="ks-ap-cols">
+      <section class="ks-glass ks-ap-pn" aria-labelledby="bk-h">
+        <div class="ks-tabs" id="sportTabs" role="group" aria-label="Sport" hidden></div>
+        <div class="ks-tabs" id="courts" role="group" aria-label="Court"></div>
+        <div class="ks-tabs" id="days" role="group" aria-label="Date"></div>
+        <div class="ks-sg" id="slots" role="group" aria-label="Hours"></div>
+        <ul class="ks-leg" aria-label="Legend"><li class="l-free">Free</li><li class="l-sel">Picked</li><li class="l-held">Held by someone</li><li class="l-booked">Booked by others</li><li class="l-blocked">Blocked by owner</li><li class="l-mine">Yours</li></ul>
+      </section>
+      <section class="ks-glass ks-ap-pn ks-ck" id="panel" aria-live="polite" aria-label="Checkout"><p class="ks-note">Tap free slots to pick one or more hours.</p></section>
+    </div>
+
+    <section class="ks-rv-s" id="rvw" aria-labelledby="rv-h">
+      <h2 class="ks-ap-h" id="rv-h">Reviews</h2>
+      <div id="rv-sum"></div>
+      <ul class="ks-rv-l" id="rv-list"></ul>
+      <p class="ks-note" id="rv-msg" role="status"></p>
+      <button class="ks-btn ghost" type="button" id="rv-more" hidden>Show more</button>
+    </section>
+
+    <div class="ks-ap-loc" id="locw" hidden>
+      <h2 class="ks-ap-h">Location</h2>
+      <div class="ks-glass ks-loc" id="loc"></div>
+    </div>
+
+    <div id="simw" hidden>
+      <h2 class="ks-ap-h">Similar venues nearby</h2>
+      <div class="ks-sim" id="sim"></div>
+    </div>
+  </div>
+</main>
+<div id="ks-footer"></div>
+<div id="ts" role="status"></div>
+<script src="js/api.js"></script>
+<script src="js/courts.js"></script>
+<script src="js/maps.js"></script>
+<script src="js/arena.js"></script>
+<i id="ks-end" hidden></i>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Admin - KickSlot</title>
+<meta name="description" content="Approve arenas, manage users, check bookings and emails, and moderate reviews.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..900;1,62..125,300..900&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#0f1110">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="stylesheet" href="css/ks2.css">
+<link rel="expect" href="#ks-end" blocking="render">
+</head>
+<body class="v2" data-page="admin">
+<script src="js/layout.js"></script>
+<div id="ks-nav"></div>
+<main id="main">
+<header class="pg-head pad">
+  <h1>Admin</h1>
+  <div class="ks-atabs" role="tablist" aria-label="Admin sections" id="atabs"></div>
+</header>
+<div class="pg-body pad ks-acc">
+<section aria-label="Admin">
+  <div id="apanels">
+    <div role="tabpanel" id="pn-approvals" aria-labelledby="tab-approvals" tabindex="0">
+      <p class="ks-sub">Approve an arena to make it bookable, or send it back with a reason the owner can act on.</p>
+      <h2 class="ks-acc-h">Waiting for approval</h2>
+      <div id="pending" class="ks-bks"><p class="ks-note">Loading</p></div>
+      <h2 class="ks-acc-h">Recently decided</h2>
+      <div id="recent" class="ks-bks"></div>
+    </div>
+  </div>
+</section>
+</div>
+</main>
+<div id="ks-footer"></div>
+<div id="ts" role="status"></div>
+<script src="js/api.js"></script>
+<script src="js/courts.js"></script>
+<script src="js/pitch.js"></script>
+<script src="js/admin.js"></script>
+<i id="ks-end" hidden></i>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Venues - KickSlot</title>
+<meta name="description" content="Compare sports venues in Faisalabad by area, price, facilities and free hours.">
+<meta name="theme-color" content="#0f1110">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..900;1,62..125,300..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/ks2.css">
+<link rel="expect" href="#ks-end" blocking="render">
+</head>
+<body class="v2" data-page="arenas">
+<script src="js/layout.js"></script>
+<div id="ks-nav"></div>
+<main id="main">
+  <header class="pg-head pad">
+    <h1 id="h1">Find a court in Faisalabad</h1>
+
+    <div class="ks-sportrow" id="sportRow">
+      <span class="sr" id="sportLbl">Sport</span>
+      <div class="ks-chips" id="sportChips" role="group" aria-labelledby="sportLbl"></div>
+    </div>
+
+    <form class="ks-glass ks-filters" id="ff" aria-label="Filter venues" onsubmit="return false">
+      <label class="ks-field"><span>Area</span><select id="fa"><option value="">All areas</option></select></label>
+      <label class="ks-field"><span>Facility</span><select id="ffac">
+        <option value="">Any facility</option><option>Floodlights</option><option>Parking</option><option>Changing room</option><option>Cafe</option></select></label>
+      <label class="ks-field"><span>Max price per hour: <b id="fpv">Any</b></span><input type="range" id="fp" min="250" max="6000" step="250" value="6000"></label>
+      <label class="ks-field"><span>Sort</span><select id="fs">
+        <option value="popular">Popular</option><option value="cheapest">Cheapest</option><option value="free">Most free slots</option></select></label>
+      <div class="ks-field ks-f-dates"><span id="fdl">Day</span><div class="ks-tabs" id="fd" role="group" aria-labelledby="fdl"></div></div>
+    </form>
+  </header>
+
+  <section class="pg-body pad" aria-labelledby="count">
+    <div class="ks-ar-bar">
+      <p class="ks-count" id="count" aria-live="polite"></p>
+      <button class="ks-btn ghost ks-mapbtn" id="mapbtn" type="button" aria-expanded="true" aria-controls="mapbox" hidden>Hide map</button>
+    </div>
+
+    <div class="ks-ar-cols" id="cols">
+      <div class="ks-ar-list">
+        <p class="ks-note" id="mapnote" hidden>Map is not available right now, so here is the list.</p>
+        <div class="ks-list" id="list" aria-live="polite"><p class="ks-note">Loading venues</p></div>
+      </div>
+      <aside class="ks-ar-map" id="mapbox" aria-label="Venue map" hidden>
+        <div class="ks-mapwrap"><div id="map"></div>
+          <div class="ks-info" id="info" hidden></div></div>
+      </aside>
+    </div>
+  </section>
+</main>
+<div id="ks-footer"></div>
+<div id="ts" role="status"></div>
+<script src="js/api.js"></script>
+<script src="js/courts.js"></script>
+<script src="js/maps.js"></script>
+<script src="js/arenas.js"></script>
+<i id="ks-end" hidden></i>
+</body>
+</html>

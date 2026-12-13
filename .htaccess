@@ -1,0 +1,12 @@
+# KickSlot: per-folder Apache rules (needs AllowOverride All and mod_headers).
+
+# Browsers must re-check pages, scripts and styles on every load (a cheap 304 when unchanged),
+# so an update never runs with a stale copy of one file next to a fresh copy of another.
+<IfModule mod_headers.c>
+    <FilesMatch "\.(html|js|css)$">
+        Header set Cache-Control "no-cache"
+    </FilesMatch>
+</IfModule>
+
+# Internals (vendored libraries, mail log, tests, scripts) are never served.
+RedirectMatch 404 (?i)^/kickslot/(lib|data|tests|scripts|sql|config|docs|src|uploads|\.git|\.superpowers)(/|$)

@@ -1,0 +1,4 @@
+# Uploaded files can never run as code.
+<FilesMatch "(?i)\.(php|phtml|phar|pht|phps)$">
+    Require all denied
+</FilesMatch>

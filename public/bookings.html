@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>My bookings - KickSlot</title>
+<meta name="description" content="Your upcoming and past bookings on KickSlot. Pay, or cancel up to 3 hours before the slot.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..900;1,62..125,300..900&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#0f1110">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="stylesheet" href="css/ks2.css">
+<link rel="expect" href="#ks-end" blocking="render">
+</head>
+<body class="v2" data-page="bookings">
+<script src="js/layout.js"></script>
+<div id="ks-nav"></div>
+<main id="main">
+<header class="pg-head pad">
+  <h1>My bookings</h1>
+</header>
+<div class="pg-body pad ks-acc">
+<section aria-label="My bookings">
+  <div id="banner" role="status"></div>
+  <p class="ks-sub">Cancel up to 3 hours before the slot starts for a refund.</p>
+  <h2 class="ks-acc-h">Upcoming</h2>
+  <div id="up" class="ks-bks"><p class="ks-note">Loading</p></div>
+  <h2 class="ks-acc-h">Past</h2>
+  <div id="past" class="ks-bks"></div>
+</section>
+</div>
+</main>
+<div id="ks-footer"></div>
+<div id="ts" role="status"></div>
+<script src="js/api.js"></script>
+<script src="js/courts.js"></script>
+<script src="js/bookings.js"></script>
+<i id="ks-end" hidden></i>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Payment settings - KickSlot</title>
+<meta name="description" content="Set the online discount and the deposit for pay-at-ground bookings.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..900;1,62..125,300..900&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#0f1110">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="stylesheet" href="css/ks2.css">
+<link rel="expect" href="#ks-end" blocking="render">
+</head>
+<body class="v2" data-page="owner-settings">
+<script src="js/layout.js"></script>
+<div id="ks-nav"></div>
+<main id="main">
+<header class="pg-head pad">
+  <h1>Settings</h1>
+  <div class="ks-ow-top"><nav class="ks-tabs ks-ow-menu" id="own-menu" aria-label="Owner pages"></nav><div class="ks-ow-switch" id="own-switch"></div></div>
+</header>
+<div class="pg-body pad ks-acc">
+<section aria-label="Payment settings">
+  <div id="own-status"></div>
+  <div id="own-body">
+    <form class="ks-glass ks-ow-card ks-ow-form" id="sf" novalidate>
+      <p class="ks-note" id="sfMsg" role="alert" hidden></p>
+      <label class="ks-field"><span>Online discount (0 to 50%)</span><input type="number" id="s-pct" min="0" max="50" step="1" inputmode="numeric" required></label>
+      <label class="ks-field"><span>Deposit for pay-at-ground (Rs 0 to 5,000)</span><input type="number" id="s-dep" min="0" max="5000" step="50" inputmode="numeric" required></label>
+      <p class="ks-ow-eg" id="eg" aria-live="polite"></p>
+      <button class="ks-btn" type="submit" id="sfSave">Save settings</button>
+    </form>
+  </div>
+</section>
+</div>
+</main>
+<div id="ks-footer"></div>
+<div id="ts" role="status"></div>
+<script src="js/api.js"></script>
+<script src="js/courts.js"></script>
+<script src="js/owner-shell.js"></script>
+<script src="js/owner-settings.js"></script>
+<i id="ks-end" hidden></i>
+</body>
+</html>

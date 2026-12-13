@@ -1,0 +1,2 @@
+name,area,address,map_url,phone,whatsapp,lat,lng,open_hour,close_hour,courts,base_price,peak_price,peak_start,peak_end,facilities,description,google_rating,google_count,link_url
+Example Sports Club,Canal Expressway,"Plot 12, Canal Expressway, Faisalabad",https://www.google.com/maps/search/?api=1&query=Example%20Sports%20Club%20Faisalabad,03001234567,03001234567,31.3980,73.0420,10,26,padel:2:5000|futsal:1:3500,3500,6000,17,23,Floodlights;Parking;Cafe,Padel courts and a futsal pitch.,4.5,20,https://example.com

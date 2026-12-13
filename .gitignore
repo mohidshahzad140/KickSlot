@@ -1,0 +1,17 @@
+# Private settings
+.env
+config/config.php
+config/gmail.php
+
+# Made while the app runs
+data/*
+!data/arenas-template.csv
+public/img/arenas/*/
+deploy/
+sql/arenas-import.sql
+
+# Never needed here
+node_modules/
+*.log
+Thumbs.db
+.DS_Store

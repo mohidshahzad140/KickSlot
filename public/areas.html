@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Areas - KickSlot</title>
+<meta name="description" content="Browse sports venues in Faisalabad by area: futsal, padel, cricket, badminton, table tennis and snooker.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..900;1,62..125,300..900&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#0f1110">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="stylesheet" href="css/ks2.css">
+<link rel="expect" href="#ks-end" blocking="render">
+</head>
+<body class="v2" data-page="areas">
+<script src="js/layout.js"></script>
+<div id="ks-nav"></div>
+<main id="main">
+<header class="pg-head pad">
+  <h1 id="h1">Courts near you</h1>
+  <p class="lead">Pick your area and see the arenas nearby, with the cheapest hour at each.</p>
+</header>
+<div class="pg-body pad">
+<section aria-labelledby="h1">
+  <div class="ks-areas" id="areas" aria-live="polite"><p class="ks-note">Loading areas</p></div>
+</section>
+</div>
+</main>
+<div id="ks-footer"></div>
+<div id="ts" role="status"></div>
+<script src="js/api.js"></script>
+<script src="js/courts.js"></script>
+<script src="js/areas.js"></script>
+<i id="ks-end" hidden></i>
+</body>
+</html>

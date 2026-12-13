@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mock payment - KickSlot</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..900;1,62..125,300..900&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#0f1110">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="stylesheet" href="css/ks2.css">
+<link rel="expect" href="#ks-end" blocking="render">
+</head>
+<body class="v2" data-page="pay">
+<script src="js/layout.js"></script>
+<main id="main">
+<section class="ks-pad ks-center" aria-label="Mock payment">
+  <div class="ks-glass ks-term">
+    <div class="ks-term-top">
+      <a class="ks-logo" href="index.html" aria-label="KickSlot home"><svg viewBox="-2 0 68 64" width="30" height="30" aria-hidden="true"><g fill="#fff"><path d="M9 6h13l-8.4 52H.6z"/><path d="M17.5 31.5 39 6h15L27.8 36.5z"/><path d="M24.6 33.5h12.6L43 58H29.4z"/></g><circle cx="54" cy="38" r="8.5" fill="#ff6a1f"/></svg><span>KickSlot</span></a>
+      <span class="ks-status"><i class="ks-dot"></i>Mock gateway</span>
+    </div>
+    <h1>Checkout</h1>
+    <p class="ks-note">This is a demo. No real money moves, and there is nothing to type in.</p>
+    <div id="info" role="status"><p class="ks-note">Loading</p></div>
+    <div id="actions" class="pm" hidden>
+      <fieldset class="pm-ways">
+        <legend>Pay with</legend>
+        <label class="pm-way"><input type="radio" name="way" value="card" checked><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.500" y="5" width="19" height="14" rx="2.500"/><path d="M2.500 10h19M6 15h4"/></svg><b>Card</b></label>
+        <label class="pm-way"><input type="radio" name="way" value="easypaisa"><i class="pm-dot ep" aria-hidden="true"></i><b>Easypaisa</b></label>
+        <label class="pm-way"><input type="radio" name="way" value="jazzcash"><i class="pm-dot jc" aria-hidden="true"></i><b>JazzCash</b></label>
+      </fieldset>
+      <div class="pm-show" id="show" aria-live="polite"></div>
+      <p class="ks-err" id="err" role="alert"></p>
+      <button class="ks-btn" id="pay" type="button"></button>
+      <button class="ks-btn ghost" id="fail" type="button">Simulate failure</button>
+    </div>
+    <p class="ks-err" id="stop" role="alert"></p>
+    <a class="ks-link" href="bookings.html" style="align-self:center">Back to my bookings</a>
+  </div>
+</section>
+</main>
+</div>
+<script src="js/pay-mock.js"></script>
+<i id="ks-end" hidden></i>
+</body>
+</html>
